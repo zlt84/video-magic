@@ -1,0 +1,15 @@
+# függőségek, build
+node_modules/
+web/dist/
+__pycache__/
+*.pyc
+
+# titkok
+.env
+.env.*
+!.env.example
+
+# projektek: videók, képek, zenék, költségek nem kerülnek a repóba,
+# csak a jelenet-kompozitáló szkriptek
+projects/*/*
+!projects/*/tools/
